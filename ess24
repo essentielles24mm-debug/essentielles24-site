@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#2a7bd3"/><circle cx="32" cy="32" r="14" fill="white"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64">
+<rect width="280" height="64" rx="12" fill="white"/>
+<circle cx="32" cy="32" r="16" fill="#2a7bd3"/>
+<text x="64" y="40" font-family="Arial, sans-serif" font-size="22" fill="#2a7bd3">Éssentielles 24</text>
+</svg><!doctype html><html lang="fr"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Éssentielles 24 – Distributrices d’hygiène 24/7 à Drummondville</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="styles.css"/>
+</head><body>
+<header><div class="container" style="display:flex;align-items:center;gap:1rem;justify-content:space-between;">
+  <img src="assets/logo.svg" alt="Logo Éssentielles 24" style="height:40px"/>
+  <a class="cta" href="#contact">Demander une installation</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="container">
+  <p class="small">Drummondville et régions</p>
+  <h1>Distributrices d’hygiène personnelle, service clé en main</h1>
+  <p>Installation gratuite, réapprovisionnement et entretien inclus. Produits essentiels : tampons, serviettes, analgésiques, déodorants, brosses à dents, lingettes, etc.</p>
+  <a class="cta" href="#contact">Obtenir une soumission</a>
+</div></section>
+
+<section class="section"><div class="container">
+  <h2>Contact</h2>
+  <p>Écrivez-nous à <b>essentielles24mm@gmail.com</b> ou téléphonez au <b>819-313-2139</b>.</p>
+  <form method="POST" action="mailto:essentielles24mm@gmail.com?subject=Demande%20d'installation%20-%20Essentielles24" enctype="text/plain">
+    <p><label>Nom et établissement<br><input name="nom" required style="width:100%;padding:.6rem"/></label></p>
+    <p><label>Courriel<br><input type="email" name="courriel" required style="width:100%;padding:.6rem"/></label></p>
+    <p><label>Téléphone<br><input name="telephone" style="width:100%;padding:.6rem"/></label></p>
+    <p><label>Votre besoin<br><textarea name="message" rows="5" style="width:100%;padding:.6rem"></textarea></label></p>
+    <p><button class="cta" type="submit">Envoyer</button></p>
+  </form>
+</div></section>
+</main>
+
+<footer class="footer"><div class="container">
+  <div><strong>Éssentielles 24</strong> — Drummondville</div>
+  <div class="small">Adresse : 5145 rue Élisabeth, Drummondville, QC J2E 1W2 • Courriel : essentielles24mm@gmail.com • Tél. : 819-313-2139</div>
+  <div class="small">© 2025 Éssentielles 24. Tous droits réservés.</div>
+</div></footer>
+</body></html>
